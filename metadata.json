@@ -1,0 +1,6 @@
+{
+  "name": "TOTP Authenticator",
+  "description": "An interactive, educational 2FA Authenticator that generates, visualizes, and explains Time-based One-Time Passwords (TOTP) in real-time.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
